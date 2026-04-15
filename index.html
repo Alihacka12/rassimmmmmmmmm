@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Ramile 💕</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+html,body {
+  width:100%; height:100%; overflow:hidden;
+  background:#0d0610; font-family:'Lora',serif;
+  color:#fff0f5; user-select:none;
+}
+#bg { position:fixed; inset:0; pointer-events:none; z-index:0; overflow:hidden; }
+.p  { position:absolute; bottom:-30px; animation:rise linear infinite; opacity:0; }
+@keyframes rise {
+  0%  { transform:translateY(0) rotate(0deg);    opacity:0; }
+  10% { opacity:.9; }
+  90% { opacity:.3; }
+  100%{ transform:translateY(-110vh) rotate(360deg); opacity:0; }
+}
+.screen {
+  position:fixed; inset:0;
+  display:flex; flex-direction:column;
+  align-items:center; justify-content:center;
+  padding:2rem 1.5rem; z-index:10;
+  transition:opacity .7s,transform .7s;
+}
+.screen.out { opacity:0; pointer-events:none; transform:scale(.94); }
+
+/* SCREEN 1 */
+#s1 { background:radial-gradient(ellipse at 50% 35%,#3a0a20 0%,#0d0610 65%); text-align:center; }
+.rose {
+  font-size:5rem; display:block;
+  animation:hb 1.8s ease-in-out infinite;
+  filter:drop-shadow(0 0 18px #ff2d5588);
+  margin-bottom:1.2rem;
+}
+@keyframes hb {
+  0%,100%{ transform:scale(1); }
+  30%    { transform:scale(1.13); }
+  50%    { transform:scale(1); }
+  70%    { transform:scale(1.07); }
+}
+.name {
+  font-family:'Dancing Script',cursive;
+  font-size:clamp(3rem,14vw,5.5rem);
+  color:#ff2d55; text-shadow:0 0 30px #ff2d5560;
+  line-height:1; animation:fi 1s ease both;
+}
+.sub  { font-style:italic; font-size:clamp(.85rem,3.8vw,1.05rem); color:#ffaac0; margin-top:.4rem; animation:fi 1.3s ease both; }
+.bar  { width:70px; height:1px; background:linear-gradient(90deg,transparent,#d4a04a,transparent); margin:1.5rem auto; animation:fi 1.5s ease both; }
+.q    { font-family:'Playfair Display',serif; font-size:clamp(1.2rem,5.5vw,1.7rem); line-height:1.65; max-width:320px; animation:fi 1.8s ease both; }
+.q em { color:#ffaac0; font-style:italic; }
+@keyframes fi { from{opacity:0;transform:translateY(16px)} to{opacity:1;transform:translateY(0)} }
+
+/* YES — fixed, center-bottom */
+#byes {
+  position:fixed; bottom:90px; left:50%; transform:translateX(-50%);
+  z-index:50;
+  background:linear-gradient(135deg,#ff2d55,#8b0a2e);
+  color:#fff; border:none;
+  padding:1rem 2.8rem; border-radius:50px;
+  font-family:'Playfair Display',serif; font-size:1.2rem;
+  cursor:pointer; box-shadow:0 8px 28px #ff2d5566;
+  animation:fi 2s ease both; touch-action:manipulation;
+}
+#byes:active { transform:translateX(-50%) scale(.96); }
+
+/* NO — floats freely */
+#bno {
+  position:fixed; z-index:50;
+  background:transparent; color:#ffaac0;
+  border:1.5px solid #ffaac0;
+  padding:.75rem 1.8rem; border-radius:50px;
+  font-family:'Playfair Display',serif; font-size:1rem;
+  cursor:pointer;
+  transition:top .28s cubic-bezier(.36,.07,.19,.97),
+             left .28s cubic-bezier(.36,.07,.19,.97),
+             opacity .4s, font-size .3s, padding .3s;
+  animation:fi 2.2s ease both; touch-action:manipulation;
+}
+
+/* SCREEN 2 */
+#s2 {
+  background:radial-gradient(ellipse at 50% 20%,#250a14 0%,#0a0408 70%);
+  overflow-y:auto; justify-content:flex-start;
+  padding-top:2.5rem; padding-bottom:3rem;
+  text-align:center; -webkit-overflow-scrolling:touch;
+}
+#s2::-webkit-scrollbar{display:none}
+.ye { font-size:3.2rem; animation:bi .5s both; }
+@keyframes bi {
+  0%  {transform:scale(0);opacity:0}
+  60% {transform:scale(1.2);opacity:1}
+  80% {transform:scale(.92)}
+  100%{transform:scale(1)}
+}
+.yt {
+  font-family:'Dancing Script',cursive;
+  font-size:clamp(2rem,9vw,3.2rem);
+  color:#ff2d55; text-shadow:0 0 20px #ff2d5555;
+  margin-top:.4rem; animation:fi .5s .2s ease both;
+}
+.card {
+  background:linear-gradient(145deg,#220a14dd,#160508dd);
+  border:1px solid #ff2d5540; border-radius:20px;
+  padding:1.8rem 1.4rem; margin:1.5rem 0;
+  max-width:400px; width:100%;
+  box-shadow:0 12px 40px #ff2d5520,inset 0 1px 0 #ff2d5530;
+  animation:fi .5s .4s ease both; text-align:left; position:relative;
+}
+.card::after {
+  content:'❝'; position:absolute; top:.8rem; right:1rem;
+  font-size:3.5rem; color:#ff2d5520;
+  font-family:Georgia,serif; line-height:1;
+}
+.ch  { font-family:'Dancing Script',cursive; font-size:1.5rem; color:#ff2d55; margin-bottom:1rem; }
+.cb  { font-size:clamp(.88rem,3.4vw,1rem); line-height:1.9; color:#f8ccd8; font-style:italic; }
+.cb p{ margin-bottom:.9rem; }
+.cb p:last-child{margin-bottom:0}
+.cs  { font-family:'Dancing Script',cursive; font-size:1.2rem; color:#d4a04a; margin-top:1.2rem; text-align:right; }
+.hrow{ font-size:1.7rem; letter-spacing:.3rem; margin:.5rem 0 1.5rem; animation:fi .5s .7s ease both; }
+
+/* CONFETTI */
+#conf{ position:fixed; inset:0; pointer-events:none; z-index:200; }
+.c   { position:absolute; animation:cf linear forwards; }
+@keyframes cf {
+  0%  { transform:translateY(-20px) rotate(0deg); opacity:1; }
+  100%{ transform:translateY(105vh) rotate(800deg); opacity:0; }
+}
+</style>
+</head>
+<body>
+
+<div id="bg"></div>
+
+<!-- SCREEN 1 -->
+<div class="screen" id="s1">
+  <span class="rose">🌹</span>
+  <div class="name">Ramile</div>
+  <div class="sub">sənə bir şey soruşmaq istəyirəm...</div>
+  <div class="bar"></div>
+  <div class="q">Mənim <em>sevgilim</em> olmaq<br>istəyirsənmi? 🥺</div>
+</div>
+
+<!-- YES BUTTON -->
+<button id="byes" onclick="doYes()">Bəli ❤️</button>
+
+<!-- NO BUTTON (floats free) -->
+<button id="bno">Xeyr 🙁</button>
+
+<!-- SCREEN 2 -->
+<div class="screen out" id="s2">
+  <div class="ye">🎉💕🎉</div>
+  <div class="yt">Nə qədər xoşbəxtəm!</div>
+  <div class="card">
+    <div class="ch">Əziz Ramilem,</div>
+    <div class="cb">
+      <p>Sən mənim həyatıma girəndən hər şey dəyişdi. Hər sabah sənin xəyalı ilə açılır gözlərim.</p>
+      <p>Gülüşün — dünyamı nurlandırır. Baxışların — ürəyimi coşdurur. Səsin — qulağımda ən gözəl musiqi.</p>
+      <p>Sənin olmağını istəyirəm — ən çətin anlarda da, ən xoşbəxt anlarda da. Əlindən tutub hər yola getmək istəyirəm.</p>
+      <p>Çünki bu dünyada tək bir sən varsın — <em>mənim Ramilem.</em> 🌹</p>
+    </div>
+    <div class="cs">— Sənin olub qalan biri 💌</div>
+  </div>
+  <div class="hrow">💖 💗 💘 💝 💖</div>
+</div>
+
+<div id="conf"></div>
+
+<script>
+/* BG PARTICLES */
+const emojis=['❤️','🌹','💕','🌸','✨','💗','🌺','💝'];
+const bg=document.getElementById('bg');
+for(let i=0;i<25;i++){
+  const d=document.createElement('div');
+  d.className='p';
+  d.textContent=emojis[i%emojis.length];
+  d.style.cssText=`left:${Math.random()*100}vw;font-size:${.9+Math.random()*1.1}rem;animation-duration:${7+Math.random()*9}s;animation-delay:${Math.random()*10}s;`;
+  bg.appendChild(d);
+}
+
+/* NO BUTTON */
+const no=document.getElementById('bno');
+let cnt=0;
+
+// initial position – center, slightly below middle
+no.style.top  = Math.round(window.innerHeight*.54)+'px';
+no.style.left = Math.round(window.innerWidth *.5 - 60)+'px';
+
+function rnd(){
+  const bw=120, bh=52, mg=24;
+  let x,y,tries=0;
+  do {
+    x=mg+Math.random()*(window.innerWidth -bw-mg*2);
+    y=mg+Math.random()*(window.innerHeight-bh-mg*2);
+    tries++;
+    // avoid overlapping the YES button zone (bottom center)
+  } while(tries<20 && y>window.innerHeight*.72 && x>window.innerWidth*.25 && x<window.innerWidth*.75);
+  return{x,y};
+}
+
+function runAway(e){
+  if(e) e.preventDefault();
+  cnt++;
+  if(cnt>=8){ no.style.opacity='0'; no.style.pointerEvents='none'; return; }
+  const fs=Math.max(.65,1-cnt*.05);
+  no.style.fontSize=fs+'rem';
+  no.style.padding=(.75*fs)+'rem '+(1.8*fs)+'rem';
+  const{x,y}=rnd();
+  no.style.left=x+'px';
+  no.style.top=y+'px';
+}
+
+no.addEventListener('mouseenter', runAway);
+no.addEventListener('touchstart', runAway,{passive:false});
+no.addEventListener('click',      runAway);
+
+/* YES */
+function doYes(){
+  spawnConf();
+  document.getElementById('s1').classList.add('out');
+  document.getElementById('byes').style.display='none';
+  no.style.display='none';
+  setTimeout(()=>document.getElementById('s2').classList.remove('out'),300);
+}
+
+/* CONFETTI */
+function spawnConf(){
+  const cols=['#ff2d55','#ffd6e0','#d4a04a','#ffa7c0','#fff0f5','#8b0a2e','#ff6b8a'];
+  const c=document.getElementById('conf');
+  for(let i=0;i<90;i++){
+    const el=document.createElement('div');
+    el.className='c';
+    const sz=5+Math.random()*8;
+    el.style.cssText=`
+      left:${Math.random()*100}vw;
+      width:${sz}px;height:${sz}px;
+      background:${cols[Math.floor(Math.random()*cols.length)]};
+      border-radius:${Math.random()>.5?'50%':'2px'};
+      animation-duration:${1.2+Math.random()*2}s;
+      animation-delay:${Math.random()*.6}s;
+    `;
+    c.appendChild(el);
+    setTimeout(()=>el.remove(),3200);
+  }
+}
+</script>
+</body>
+</html>
